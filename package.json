@@ -1,0 +1,16 @@
+{
+  "name": "diseccion",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Lección pública de anatomía en nueve cortes, con láminas médicas reales de dominio público.",
+  "scripts": {
+    "test": "node test/diseccion.test.mjs",
+    "build": "node scripts/build.mjs",
+    "dev": "npm run build && node scripts/servir.mjs",
+    "deploy": "npm run build && npx --yes wrangler@4.151.2 deploy"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

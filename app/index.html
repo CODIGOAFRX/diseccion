@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Disección · Lección pública de anatomía</title>
+    <meta name="description" content="Una lección de anatomía en nueve cortes con láminas médicas reales de 1425 a 1926: desollados, vísceras, heridas, enfermedades, osarios y embalsamadores. Todas de dominio público.">
+    <meta name="theme-color" content="#060504">
+    <meta name="color-scheme" content="dark">
+    <meta property="og:title" content="Disección">
+    <meta property="og:description" content="Lección pública de anatomía en nueve cortes. Láminas reales, siglos XV a XX.">
+    <meta property="og:image" content="https://pedrogomez.dev{{BASE}}/media/gautier-angel-1600.webp">
+    <link rel="icon" href="{{BASE}}/favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="{{BASE}}/fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="{{BASE}}/diseccion.css?v={{v:diseccion.css}}">
+    <script src="{{BASE}}/arranque.js?v={{v:arranque.js}}"></script>
+    <script type="module" src="{{BASE}}/diseccion.js?v={{v:diseccion.js}}"></script>
+</head>
+<body>
+    <a class="saltar" href="#piel">Saltar la entrada</a>
+
+    <header class="hud">
+        <a class="marca" href="#umbral">Disección</a>
+        <p class="hud-acto"><span data-acto-num>0</span><span class="hud-sep" aria-hidden="true">·</span><span data-acto-nombre>El umbral</span></p>
+    </header>
+
+    <div class="incision" aria-hidden="true">
+        <div class="incision-corte"></div>
+        <span class="incision-cm"><b data-cm>0,0</b> cm</span>
+    </div>
+
+    <aside class="constantes" aria-hidden="true">
+        <span>Pulso <b data-pulso>72</b> lpm</span>
+        <span>Temp. <b data-temp>37,0</b> °C</span>
+        <span>Post mórtem <b data-pm>00:00</b></span>
+    </aside>
+
+    <main>
+        <!-- 0 · El umbral -->
+        <section id="umbral" class="acto umbral" data-scrub="pegado" data-acto="0" data-nombre="El umbral">
+            <div class="pegado">
+                <img class="umbral-cabeza" data-l="gautier-cabeza" data-pronto sizes="(min-width: 900px) 60vh, 90vw" alt="Mezzotinta en color de una cabeza humana de perfil con la piel retirada: músculos rojos de la cara, el ojo abierto y la oreja intacta.">
+                <p class="umbral-cartel">Teatro anatómico <span aria-hidden="true">·</span> Lección pública <span aria-hidden="true">·</span> Entrada libre</p>
+                <h1 class="titulo">
+                    <span class="corte corte-a">Disección</span>
+                    <span class="corte corte-b" aria-hidden="true">Disección</span>
+                </h1>
+                <div class="umbral-texto">
+                    <p class="entrada">Una lección de anatomía en nueve cortes, con láminas que hicieron médicos, grabadores y embalsamadores entre 1425 y 1926. Ninguna es inventada. Todas son de alguien que estuvo vivo.</p>
+                    <p class="aviso"><b>Aviso.</b> Cuerpos abiertos, heridas, partos malogrados y enfermedades a la vista. Si sigues bajando, el bisturí baja contigo.</p>
+                </div>
+                <p class="umbral-pie">Jacques Fabien Gautier d’Agoty, <i>Músculos de la cabeza</i>, 1745</p>
+                <p class="baja" aria-hidden="true"><span>Baja</span></p>
+            </div>
+        </section>
+
+        <!-- I · La piel -->
+        <section id="piel" class="acto piel" data-scrub="pegado" data-acto="I" data-nombre="La piel">
+            <div class="pegado piel-pegado">
+                <div class="piel-texto">
+                    <p class="registro">00:04 · Incisión en Y, de los hombros al pubis.</p>
+                    <h2 class="acto-titulo"><span class="num">I</span> La piel</h2>
+                    <p>Hacia 1430, en un rollo de pergamino de varios metros, alguien del taller del cirujano John of Arderne dibujó el mismo cuerpo cinco veces. Y cada vez le quitaba algo.</p>
+                    <ol class="capas-lista">
+                        <li data-capa="0">Piel</li>
+                        <li data-capa="1">Venas</li>
+                        <li data-capa="2">Músculo</li>
+                        <li data-capa="3">Vísceras</li>
+                        <li data-capa="4">Hueso</li>
+                    </ol>
+                    <p class="piel-final">Lo que queda debajo de todo siempre sonríe.</p>
+                </div>
+                <div class="capas" data-capas>
+                    <figure class="capa" style="--i:0"><img data-l="arderne-desnudo" data-cargar sizes="(min-width: 900px) 40vw, 80vw" alt="Figura de un hombre desnudo, de frente, con la piel rosada, rodeada de texto manuscrito en latín."></figure>
+                    <figure class="capa" style="--i:1"><img data-l="arderne-venas" data-cargar sizes="(min-width: 900px) 40vw, 80vw" alt="La misma figura dibujada solo con sus venas rojas sobre el pergamino manchado."></figure>
+                    <figure class="capa" style="--i:2"><img data-l="arderne-musculos" data-cargar sizes="(min-width: 900px) 40vw, 80vw" alt="La figura sin piel: una calavera sonriente y el cuerpo envuelto en músculo rojo sobre los huesos."></figure>
+                    <figure class="capa" style="--i:3"><img data-l="arderne-visceras" data-cargar sizes="(min-width: 900px) 40vw, 80vw" alt="La figura abierta: corazón, pulmones, hígado y riñones pintados en rojo dentro del cuerpo."></figure>
+                    <figure class="capa" style="--i:4"><img data-l="arderne-huesos" data-cargar sizes="(min-width: 900px) 40vw, 80vw" alt="La figura reducida al esqueleto, con la columna y las costillas a la vista."></figure>
+                    <div class="bisturi" aria-hidden="true"></div>
+                </div>
+                <p class="pie-capas">{{pie:arderne-musculos}}</p>
+            </div>
+        </section>
+
+        <!-- II · La carne -->
+        <section id="carne" class="acto carne" data-scrub="pegado" data-acto="II" data-nombre="La carne">
+            <div class="pegado carne-pegado">
+                <div class="pista" data-pista>
+                    <div class="carne-intro">
+                        <p class="registro">00:31 · Se separa la piel del tejido muscular.</p>
+                        <h2 class="acto-titulo"><span class="num">II</span> La carne</h2>
+                        <p>Jacques Fabien Gautier d’Agoty imprimía en color con cuatro planchas de mezzotinta cuando casi nadie sabía hacerlo. Los cuerpos los abría el anatomista Duverney. Él tenía que darse prisa: la carne cambia de color en pocas horas.</p>
+                        <p class="carne-flecha" aria-hidden="true">Sigue bajando <span>→</span></p>
+                    </div>
+                    <figure class="lamina en-pista" data-enfoque>
+                        <img data-l="gautier-angel" sizes="(min-width: 900px) 55vh, 80vw" alt="Mujer de espaldas, sentada, con la piel de la espalda abierta y doblada hacia los lados como dos alas; se ven los músculos y las costillas. Gira la cabeza para mirar atrás.">
+                        <figcaption><p>La llaman «el ángel anatómico». La piel de la espalda abierta como dos alas. Ella se vuelve a mirar.</p>{{pie:gautier-angel}}</figcaption>
+                    </figure>
+                    <figure class="lamina en-pista" data-enfoque>
+                        <img data-l="gautier-cuello" sizes="(min-width: 900px) 55vh, 80vw" alt="Cabeza vista por detrás, inclinada hacia delante, con la piel de la nuca retirada y los músculos rojos en tiras.">
+                        <figcaption><p>La nuca, doblada hacia delante. La postura de quien espera el hacha.</p>{{pie:gautier-cuello}}</figcaption>
+                    </figure>
+                    <figure class="lamina en-pista" data-enfoque>
+                        <img data-l="gautier-brazo" sizes="(min-width: 900px) 55vh, 80vw" alt="Brazos, antebrazos y manos desollados, dispuestos en filas como piezas sobre un fondo oscuro.">
+                        <figcaption><p>Brazos desmontados en piezas, ordenados como en un mostrador.</p>{{pie:gautier-brazo}}</figcaption>
+                    </figure>
+                    <figure class="lamina en-pista" data-enfoque>
+                        <img data-l="gautier-mano" sizes="(min-width: 900px) 55vh, 80vw" alt="Cinco manos desolladas vistas por el dorso, con los tendones blancos y la carne roja.">
+                        <figcaption><p>Cinco manos sin piel. Ninguna está quieta.</p>{{pie:gautier-mano}}</figcaption>
+                    </figure>
+                    <figure class="lamina en-pista" data-enfoque>
+                        <img data-l="gautier-pierna" sizes="(min-width: 900px) 55vh, 80vw" alt="Piernas y pies desollados colgando en vertical, uno junto a otro, como en una carnicería.">
+                        <figcaption><p>Piernas y pies, colgados uno junto a otro.</p>{{pie:gautier-pierna}}</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- III · Los desollados -->
+        <section id="danza" class="acto danza" data-scrub="paso" data-acto="III" data-nombre="Los desollados">
+            <div class="danza-cabecera">
+                <p class="registro">01:12 · Se retiran los músculos superficiales.</p>
+                <h2 class="acto-titulo"><span class="num">III</span> Los desollados</h2>
+                <p class="cita">Hacia 1540, el grabador Juste de Juste dibujó hombres sin piel subidos unos encima de otros, haciendo equilibrios. No ilustran ningún libro de medicina. Nadie sabe para qué servían.</p>
+            </div>
+            <div class="danza-coleccion">
+                <figure class="lamina fantasma" style="--v:18"><img data-l="juste-1" sizes="(min-width: 900px) 30vw, 70vw" alt="Grabado de hombres desollados que se sostienen unos sobre otros formando una pirámide."><figcaption>{{pie:juste-1}}</figcaption></figure>
+                <figure class="lamina fantasma" style="--v:-14"><img data-l="juste-2" sizes="(min-width: 900px) 30vw, 70vw" alt="Otra pirámide de cuerpos sin piel: uno carga a otro sobre los hombros y un tercero se apoya en sus cabezas."><figcaption>{{pie:juste-2}}</figcaption></figure>
+                <figure class="lamina fantasma" style="--v:26"><img data-l="juste-3" sizes="(min-width: 900px) 30vw, 70vw" alt="Hombres desollados en equilibrio, con los brazos y las piernas enredados."><figcaption>{{pie:juste-3}}</figcaption></figure>
+                <figure class="lamina fantasma" style="--v:-8"><img data-l="juste-4" sizes="(min-width: 900px) 30vw, 70vw" alt="Cuatro figuras sin piel haciendo una torre humana."><figcaption>{{pie:juste-4}}</figcaption></figure>
+            </div>
+            <p class="danza-texto">Tres años después, Vesalio hizo posar a los suyos al aire libre, como si dieran un paseo por el campo. En 1580 Philips Galle grabó a uno con el brazo izquierdo desprendido.</p>
+            <div class="procesion">
+                <figure class="lamina fantasma" style="--v:10"><img data-l="vesalio" sizes="(min-width: 900px) 24vw, 60vw" alt="Hombre desollado de pie en un paisaje, con los brazos levantados y los músculos del cuerpo descubiertos."><figcaption>{{pie:vesalio}}</figcaption></figure>
+                <figure class="lamina fantasma" style="--v:-12"><img data-l="galle-ecorche" sizes="(min-width: 900px) 24vw, 60vw" alt="Figura desollada de pie, de perfil, con el brazo izquierdo separado del cuerpo."><figcaption>{{pie:galle-ecorche}}</figcaption></figure>
+                <figure class="lamina fantasma" style="--v:16"><img data-l="juste-giro" sizes="(min-width: 900px) 24vw, 60vw" alt="Hombre sin piel visto de espaldas, girando la cabeza hacia la izquierda."><figcaption>{{pie:juste-giro}}</figcaption></figure>
+            </div>
+        </section>
+
+        <!-- IV · Las vísceras -->
+        <section id="visceras" class="acto visceras" data-acto="IV" data-nombre="Las vísceras">
+            <div class="zoom" data-scrub="pegado" data-fx="zoom">
+                <div class="pegado zoom-pegado">
+                    <div class="zoom-cabecera">
+                        <p class="registro">01:47 · Se abre la cavidad abdominal. Se pesan los órganos.</p>
+                        <h2 class="acto-titulo"><span class="num">IV</span> Las vísceras</h2>
+                    </div>
+                    <figure class="zoom-lamina">
+                        <img data-l="mascagni" sizes="(min-width: 900px) 70vh, 95vw" alt="Torso humano abierto en color: corazón, pulmones, hígado, estómago e intestinos, con las arterias rojas y las venas azules.">
+                    </figure>
+                    <ul class="pesos">
+                        <li data-desde="0.12"><span>Corazón</span> 300 g</li>
+                        <li data-desde="0.3"><span>Pulmones</span> 1.100 g</li>
+                        <li data-desde="0.48"><span>Hígado</span> 1.500 g</li>
+                        <li data-desde="0.66"><span>Intestino delgado</span> 6 m</li>
+                    </ul>
+                    <p class="zoom-texto">Paolo Mascagni pasó la vida inyectando mercurio en los vasos linfáticos de los cadáveres para verlos brillar. Su atlas a tamaño natural se publicó ocho años después de su muerte. {{pie:mascagni}}</p>
+                </div>
+            </div>
+
+            <div class="serpiente">
+                <figure class="lamina" data-enfoque>
+                    <img data-l="serpiente" sizes="(min-width: 900px) 40vw, 90vw" alt="Grabado de un corazón abierto con una forma alargada como una serpiente enroscada dentro del ventrículo.">
+                    <figcaption>{{pie:serpiente}}</figcaption>
+                </figure>
+                <div class="serpiente-texto">
+                    <p class="registro">Hallazgo · Ventrículo izquierdo</p>
+                    <p class="grande">Londres, 1637. Al abrir el corazón de John Pennant, el médico Edward May encontró una serpiente enroscada dentro.</p>
+                    <p>Lo publicó con dibujo y todo, con cabeza y cola. Era un coágulo de sangre.</p>
+                </div>
+            </div>
+
+            <div class="perry">
+                <p class="perry-texto">Joseph Perry, 1834: abortos y enfermedades del útero, coloreados a mano para estudiantes de medicina. Se aclaran al llegar al centro de la pantalla. <b>Puedes dejar de bajar.</b></p>
+                <div class="perry-rejilla">
+                    <figure class="lamina censura" data-enfoque><img data-l="perry-a" sizes="(min-width: 900px) 30vw, 90vw" alt="Útero abierto con un feto pequeño, rodeado de membranas y tejido ensangrentado."><figcaption>{{pie:perry-a}}</figcaption></figure>
+                    <figure class="lamina censura" data-enfoque><img data-l="perry-b" sizes="(min-width: 900px) 30vw, 90vw" alt="Órganos abiertos y desgarrados en tonos marrones y rojos, con un embrión en una cavidad."><figcaption>{{pie:perry-b}}</figcaption></figure>
+                    <figure class="lamina censura" data-enfoque><img data-l="perry-c" sizes="(min-width: 900px) 30vw, 90vw" alt="Saco embrionario abierto con un embrión curvado dentro, pintado en colores de carne."><figcaption>{{pie:perry-c}}</figcaption></figure>
+                    <figure class="lamina censura" data-enfoque><img data-l="perry-d" sizes="(min-width: 900px) 30vw, 90vw" alt="Varias piezas de tejido uterino cortadas y abiertas, en rojo y ocre."><figcaption>{{pie:perry-d}}</figcaption></figure>
+                    <figure class="lamina censura" data-enfoque><img data-l="perry-e" sizes="(min-width: 900px) 30vw, 90vw" alt="Restos de un aborto: membranas desgarradas y coágulos sobre el papel."><figcaption>{{pie:perry-e}}</figcaption></figure>
+                    <figure class="lamina censura ancha" data-enfoque><img data-l="parteras" sizes="(min-width: 900px) 60vw, 95vw" alt="Ocho dibujos de úteros con el niño dentro en distintas posturas, cabeza abajo, de lado o con los brazos fuera."><figcaption><p>El niño dentro, en todas las posturas en que puede salir mal.</p>{{pie:parteras}}</figcaption></figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- V · La sangre -->
+        <section id="sangre" class="acto sangre" data-acto="V" data-nombre="La sangre">
+            <div class="heridos" data-scrub="pegado" data-fx="heridos">
+                <div class="pegado heridos-pegado">
+                    <div class="gotas" data-gotas aria-hidden="true"></div>
+                    <div class="heridos-texto">
+                        <p class="registro">02:20 · Hemorragia. Se aspira la sangre de la cavidad torácica.</p>
+                        <h2 class="acto-titulo"><span class="num">V</span> La sangre</h2>
+                        <p>El hombre herido no está sufriendo. Es un índice: cada cuchillo, cada flecha, cada maza apunta al párrafo del libro que explica cómo curar esa herida.</p>
+                        <p>Los cirujanos lo copiaron durante más de doscientos años.</p>
+                    </div>
+                    <div class="heridos-pila">
+                        <figure class="herido" data-herido><img data-l="herido-ms290" sizes="(min-width: 900px) 40vw, 80vw" alt="Hombre desnudo de pie atravesado por cuchillos, flechas y espadas, con heridas que sangran, pintado sobre pergamino."><figcaption>{{pie:herido-ms290}}</figcaption></figure>
+                        <figure class="herido" data-herido><img data-l="herido-feldbuch" sizes="(min-width: 900px) 40vw, 80vw" alt="Grabado de un hombre con el cuerpo atravesado por espadas, dagas, una lanza y flechas, con un garrote en la cabeza."><figcaption>{{pie:herido-feldbuch}}</figcaption></figure>
+                        <figure class="herido" data-herido><img data-l="herido-white" sizes="(min-width: 900px) 40vw, 80vw" alt="Grabado de un hombre musculoso atravesado por espadas y flechas, que da un paso adelante."><figcaption>{{pie:herido-white}}</figcaption></figure>
+                    </div>
+                </div>
+            </div>
+            <div class="ojos">
+                <p class="ojos-texto">Georg Bartisch, 1583. Operaba las cataratas con una aguja, con el paciente despierto y sujeto. Faltaban 263 años para el éter.</p>
+                <div class="ojos-fila">
+                    <figure class="lamina" data-enfoque><img data-l="bartisch-1" sizes="(min-width: 900px) 22vw, 45vw" alt="Grabado coloreado de un hombre barbudo con un ojo hinchado y un bulto que le asoma del párpado."><figcaption>{{pie:bartisch-1}}</figcaption></figure>
+                    <figure class="lamina" data-enfoque><img data-l="bartisch-2" sizes="(min-width: 900px) 22vw, 45vw" alt="Cara de un hombre con los ojos abiertos de par en par, sujetos con unas pinzas metálicas."><figcaption>{{pie:bartisch-2}}</figcaption></figure>
+                    <figure class="lamina" data-enfoque><img data-l="bartisch-3" sizes="(min-width: 900px) 22vw, 45vw" alt="Cabeza envuelta en un paño que solo deja ver un ojo."><figcaption>{{pie:bartisch-3}}</figcaption></figure>
+                    <figure class="lamina" data-enfoque><img data-l="arderne-sangre" sizes="(min-width: 900px) 22vw, 45vw" alt="Dibujo medieval de un hombre con gorro rojo y túnica azul que sangra por la boca; la sangre le cae hasta los pies."><figcaption>{{pie:arderne-sangre}}</figcaption></figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- VI · La enfermedad -->
+        <section id="enfermedad" class="acto enfermedad" data-acto="VI" data-nombre="La enfermedad">
+            <div class="lenguas" data-scrub="pegado" data-fx="lenguas">
+                <div class="pegado lenguas-pegado">
+                    <div class="lenguas-texto">
+                        <p class="registro">03:05 · Se toman muestras de lengua, piel y ganglios.</p>
+                        <h2 class="acto-titulo"><span class="num">VI</span> La enfermedad</h2>
+                        <p>Cádiz, 1819. Ocho lenguas de enfermos de fiebre amarilla, de los primeros días al último. Un médico francés las publicó al año siguiente.</p>
+                        <p class="fase" aria-hidden="true">Fase <b data-fase>I</b> de IV</p>
+                    </div>
+                    <figure class="lenguas-lamina" data-lenguas>
+                        <img data-l="lenguas" sizes="(min-width: 900px) 70vh, 90vw" alt="Ocho lenguas sacadas de la boca, en cuatro filas: de rosadas y cubiertas de blanco a rojas, secas y casi negras.">
+                        <figcaption>{{pie:lenguas}}</figcaption>
+                    </figure>
+                </div>
+            </div>
+            <div class="males">
+                <figure class="lamina ancha" data-enfoque>
+                    <img data-l="mano-viruela" sizes="(min-width: 900px) 60vw, 95vw" alt="Mano con dos pústulas grandes, redondas y abultadas, en el dorso y en la muñeca.">
+                    <figcaption><p>Gloucestershire, 1796. La lechera Sarah Nelmes se contagió de una vaca llamada Blossom. Edward Jenner sacó pus de estas pústulas y se lo metió en el brazo a un niño de ocho años. Así nació la vacuna.</p>{{pie:mano-viruela}}</figcaption>
+                </figure>
+                <figure class="lamina" data-enfoque>
+                    <img data-l="gomas" sizes="(min-width: 900px) 30vw, 90vw" alt="Grabado de un perfil humano con bultos enormes en la nariz y la cara.">
+                    <figcaption><p>Tumores de la sífilis en su última fase, en un manual para leer en casa.</p>{{pie:gomas}}</figcaption>
+                </figure>
+                <figure class="lamina" data-enfoque>
+                    <img data-l="arderne-fistula" sizes="(min-width: 900px) 30vw, 90vw" alt="Hombre medio desnudo, de pie, con una herida roja abierta en el vientre.">
+                    <figcaption><p>John of Arderne escribió en 1376 cómo operar fístulas y heridas. Sin anestesia.</p>{{pie:arderne-fistula}}</figcaption>
+                </figure>
+                <figure class="lamina" data-enfoque>
+                    <img data-l="arderne-tabla" sizes="(min-width: 900px) 30vw, 90vw" alt="Hombre desnudo atado con cuerdas a una tabla de madera.">
+                    <figcaption><p>Por eso, al paciente se le ataba.</p>{{pie:arderne-tabla}}</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- VII · El cerebro -->
+        <section id="cerebro" class="acto cerebro" data-scrub="paso" data-acto="VII" data-nombre="El cerebro">
+            <div class="cerebro-cabecera">
+                <p class="registro">03:58 · Se sierra la bóveda craneal. Se extrae el encéfalo.</p>
+                <h2 class="acto-titulo"><span class="num">VII</span> El cerebro</h2>
+            </div>
+            <div class="cerebro-centro">
+                <figure class="wren">
+                    <img data-l="wren" sizes="(min-width: 900px) 50vw, 90vw" alt="Grabado del cerebro humano visto desde abajo, con los dos hemisferios, el cerebelo y los nervios que salen de la base.">
+                </figure>
+                <p class="cerebro-texto">El cerebro boca arriba, recién sacado del cráneo. Lo dibujó en 1664 Christopher Wren, el arquitecto de la catedral de San Pablo, para un libro de su amigo Thomas Willis. {{pie:wren}}</p>
+            </div>
+            <div class="cerebro-rejilla">
+                <figure class="lamina" data-enfoque><img data-l="balbi" sizes="(min-width: 900px) 30vw, 90vw" alt="Cabeza de un hombre de perfil formada por cuerpos humanos retorcidos y enredados unos con otros."><figcaption><p>Una cabeza hecha de cuerpos. De lejos es un hombre pensando.</p>{{pie:balbi}}</figcaption></figure>
+                <figure class="lamina" data-enfoque><img data-l="cabezas" sizes="(min-width: 900px) 30vw, 90vw" alt="Dos cabezas cortadas con el cráneo abierto en rodajas que dejan ver el interior del cerebro."><figcaption><p>Dos cabezas con el cráneo cortado en rodajas.</p>{{pie:cabezas}}</figcaption></figure>
+                <figure class="lamina" data-enfoque><img data-l="radiaciones" sizes="(min-width: 900px) 30vw, 90vw" alt="Corte del cerebro en forma de óvalo con líneas que salen del centro como rayos."><figcaption><p>Un manual de cromoterapia de 1878 aseguraba que el cerebro emite rayos.</p>{{pie:radiaciones}}</figcaption></figure>
+                <figure class="lamina" data-enfoque><img data-l="frankenstein" sizes="(min-width: 900px) 30vw, 90vw" alt="Grabado de un cuerpo enorme que despierta en el suelo de un laboratorio mientras su creador huye por la puerta."><figcaption><p>La primera ilustración de Frankenstein: el que se despierta en la mesa.</p>{{pie:frankenstein}}</figcaption></figure>
+            </div>
+        </section>
+
+        <!-- VIII · El osario -->
+        <section id="osario" class="acto osario" data-acto="VIII" data-nombre="El osario">
+            <div class="catacumbas" data-scrub="pegado" data-fx="linterna">
+                <div class="pegado catacumbas-pegado" data-linterna>
+                    <img class="catacumbas-foto" data-l="catacumbas" sizes="100vw" alt="Fotografía de un pasillo subterráneo con las paredes hechas de calaveras y huesos largos apilados.">
+                    <div class="oscuridad" aria-hidden="true"></div>
+                    <div class="catacumbas-texto">
+                        <p class="registro">05:30 · Se limpian los huesos. Se numeran.</p>
+                        <h2 class="acto-titulo"><span class="num">VIII</span> El osario</h2>
+                        <p>Bajo París hay unos seis millones de muertos colocados en paredes. Nadar los fotografió en 1861 con luz artificial: exposiciones de dieciocho minutos y maniquíes en lugar de obreros.</p>
+                        <p class="linterna-ayuda"><span class="con-raton">Mueve el ratón. Es la única luz.</span><span class="con-dedo">Arrastra el dedo. Es la única luz.</span></p>
+                    </div>
+                    <p class="catacumbas-pie">{{pie:catacumbas}}</p>
+                </div>
+            </div>
+            <div class="osario-cuerpo">
+                <figure class="lamina media" data-enfoque>
+                    <img data-l="media-calavera" sizes="(min-width: 900px) 40vw, 90vw" alt="Retrato grabado de una mujer con collar de perlas: la mitad izquierda de la cara es una calavera y la mitad del cuerpo, un esqueleto.">
+                    <figcaption><p>Mitad mujer. Mitad lo que va a ser.</p>{{pie:media-calavera}}</figcaption>
+                </figure>
+                <div class="mascaras">
+                    <p class="mascaras-texto">Las máscaras mortuorias se tomaban pocas horas después de morir, antes de que la cara se hundiera.</p>
+                    <figure class="lamina mascara" data-enfoque><img data-l="mascara-newton" sizes="(min-width: 900px) 24vw, 45vw" alt="Máscara de yeso blanco de un hombre mayor con los ojos cerrados, sobre fondo negro."><figcaption>{{pie:mascara-newton}}</figcaption></figure>
+                    <figure class="lamina mascara" data-enfoque><img data-l="mascara-schiller" sizes="(min-width: 900px) 24vw, 45vw" alt="Máscara de yeso de un hombre de nariz larga y ojos cerrados, sobre fondo negro."><figcaption>{{pie:mascara-schiller}}</figcaption></figure>
+                </div>
+                <div class="esqueletos">
+                    <figure class="lamina" data-enfoque><img data-l="van-dyk" sizes="(min-width: 900px) 26vw, 70vw" alt="Esqueleto humano que camina con bastón por un paisaje, con una iglesia al fondo."><figcaption>{{pie:van-dyk}}</figcaption></figure>
+                    <figure class="lamina" data-enfoque><img data-l="sujeto" sizes="(min-width: 900px) 34vw, 90vw" alt="Dos ataúdes abiertos en vertical: en uno un hombre amortajado, en el otro su esqueleto."><figcaption><p>Un número de feria de 1897: el hombre y su esqueleto, cada uno en su caja.</p>{{pie:sujeto}}</figcaption></figure>
+                    <figure class="lamina" data-enfoque><img data-l="shunsho" sizes="(min-width: 900px) 26vw, 70vw" alt="Estampa japonesa de un esqueleto encorvado sobre fondo negro que se acerca a dos figuras abrazadas."><figcaption>{{pie:shunsho}}</figcaption></figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- IX · El teatro -->
+        <section id="teatro" class="acto teatro" data-acto="IX" data-nombre="El teatro">
+            <div class="teatro-cabecera">
+                <p class="registro">06:15 · Fin de la autopsia. Se cose el cuerpo.</p>
+                <h2 class="acto-titulo"><span class="num">IX</span> El teatro</h2>
+            </div>
+            <figure class="lamina ancha" data-enfoque>
+                <img data-l="harvey" sizes="(min-width: 900px) 70vw, 95vw" alt="Pintura de unos médicos con gola alrededor de una mesa sobre la que yace un cadáver abierto.">
+                <figcaption><p>1635. William Harvey abre a Thomas Parr, que decía tener 152 años. Concluyó que lo había matado el aire de Londres.</p>{{pie:harvey}}</figcaption>
+            </figure>
+            <div class="aldini" data-scrub="paso" data-fx="aldini">
+                <figure class="aldini-lamina">
+                    <img data-l="aldini" sizes="(min-width: 900px) 70vw, 95vw" alt="Grabado de cadáveres sobre mesas conectados con cables a una pila eléctrica, mientras unos hombres los manipulan.">
+                    <div class="descarga" aria-hidden="true"></div>
+                </figure>
+                <p class="aldini-texto">Londres, 1803. Giovanni Aldini conectó una pila al cadáver de George Forster, recién ahorcado en Newgate. La mandíbula tembló. Se le abrió un ojo. Hubo quien creyó que iba a volver. {{pie:aldini}}</p>
+            </div>
+            <figure class="lamina rowlandson" data-enfoque>
+                <img data-l="rowlandson" sizes="(min-width: 900px) 45vw, 90vw" alt="Grabado en color de unos hombres que sacan un cadáver de un ataúd mientras un esqueleto los sorprende por detrás.">
+                <figcaption><p>Mientras tanto, en los cementerios: ladrones de cadáveres para las escuelas de anatomía. La Muerte hace de sereno.</p>{{pie:rowlandson}}</figcaption>
+            </figure>
+            <div class="embalsamar">
+                <p class="embalsamar-texto">Manual de embalsamamiento, Estados Unidos, 1897. Son fotografías. Primero se aspira la sangre del corazón. Luego se inyecta por el ojo.</p>
+                <div class="tira">
+                    <figure class="lamina foto" data-enfoque><img data-l="embalsamar-1" sizes="(min-width: 900px) 32vw, 90vw" alt="Fotografía antigua de un grupo de hombres alrededor de un cadáver tendido en una mesa, con láminas anatómicas en la pared."><figcaption>{{pie:embalsamar-1}}</figcaption></figure>
+                    <figure class="lamina foto" data-enfoque><img data-l="embalsamar-2" sizes="(min-width: 900px) 32vw, 90vw" alt="Fotografía de un hombre inclinado sobre el pecho de un cadáver tapado con una sábana, ante un grupo de alumnos."><figcaption>{{pie:embalsamar-2}}</figcaption></figure>
+                    <figure class="lamina foto" data-enfoque><img data-l="embalsamar-3" sizes="(min-width: 900px) 32vw, 90vw" alt="Fotografía de un embalsamador inclinado sobre la cabeza de un cadáver tapado, ante láminas anatómicas y un esqueleto colgado."><figcaption>{{pie:embalsamar-3}}</figcaption></figure>
+                </div>
+            </div>
+            <figure class="lamina ancha" data-enfoque>
+                <img data-l="molde" sizes="(min-width: 900px) 60vw, 95vw" alt="Fotografía de un vaciado en yeso de un cuerpo de mujer tendido, a medio diseccionar, entre bustos sobre pedestales.">
+                <figcaption><p>Un vaciado en yeso de un cuerpo a medio abrir. Lo hicieron para que durara más que el cuerpo.</p>{{pie:molde}}</figcaption>
+            </figure>
+        </section>
+
+        <!-- Fin -->
+        <section id="fin" class="acto fin" data-scrub="pegado" data-acto="—" data-nombre="Fin de la lección">
+            <div class="pegado fin-pegado">
+                <img class="fin-res" data-l="soutine" sizes="(min-width: 900px) 60vh, 90vw" alt="Pintura de una res abierta en canal colgada de las patas, en rojos intensos sobre un fondo azul oscuro.">
+                <div class="fin-texto">
+                    <p>Chaïm Soutine compró una res entera y la colgó en su estudio para pintarla. Cuando empezó a pudrirse, la regaba con sangre fresca del matadero para que no perdiera el color. Los vecinos llamaron a la policía.</p>
+                    <p class="fin-grande">Fin de la lección.</p>
+                    <p class="fin-ultima">Tu cuerpo está haciendo todo esto ahora mismo, por dentro, sin que lo mires.</p>
+                </div>
+                <p class="fin-pie">{{pie:soutine}}</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="creditos">
+        <h2>Las láminas</h2>
+        <p>Las {{n}} imágenes son de dominio público y vienen del <a href="https://pdimagearchive.org/" rel="noopener">Public Domain Image Archive</a>. Cada una enlaza a su ficha original. Las fechas y los hechos que cuenta esta página son reales.</p>
+        <ol class="creditos-lista">
+{{creditos}}
+        </ol>
+        <p class="firma">Disección, por <a href="https://pedrogomez.dev/">Pedro Gómez</a>, 2026. <a href="#umbral">Volver a subir: el cuerpo sigue ahí.</a></p>
+    </footer>
+</body>
+</html>

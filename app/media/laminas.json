@@ -1,0 +1,1177 @@
+{
+ "gautier-cabeza": {
+  "titulo": "Músculos de la cabeza",
+  "autor": "Jacques Fabien Gautier d'Agoty",
+  "fecha": "1745",
+  "obra": "Myologie complète en couleur et grandeur naturelle",
+  "ficha": "https://pdimagearchive.org/images/503b070e-c4ff-41df-b59d-fb873a261a76/",
+  "archivos": [
+   {
+    "archivo": "gautier-cabeza-800.webp",
+    "ancho": 567,
+    "alto": 800
+   },
+   {
+    "archivo": "gautier-cabeza-1600.webp",
+    "ancho": 850,
+    "alto": 1200
+   }
+  ],
+  "titulo_original": "Muscles of the Head"
+ },
+ "arderne-desnudo": {
+  "titulo": "Figura anatómica: la piel",
+  "autor": "Taller de John of Arderne",
+  "fecha": "h. 1425–35",
+  "obra": "Rollo de Suecia de John of Arderne",
+  "ficha": "https://pdimagearchive.org/images/de3bbef7-1804-4a46-bd77-804c6733cdcd/",
+  "archivos": [
+   {
+    "archivo": "arderne-desnudo-800.webp",
+    "ancho": 536,
+    "alto": 800
+   },
+   {
+    "archivo": "arderne-desnudo-1600.webp",
+    "ancho": 768,
+    "alto": 1146
+   }
+  ],
+  "titulo_original": "Figura anatómica: la piel"
+ },
+ "arderne-venas": {
+  "titulo": "Figura anatómica: las venas",
+  "autor": "Taller de John of Arderne",
+  "fecha": "h. 1425–35",
+  "obra": "Rollo de Suecia de John of Arderne",
+  "ficha": "https://pdimagearchive.org/images/a63ff56d-bf1b-4db3-86d0-184c1b32599c/",
+  "archivos": [
+   {
+    "archivo": "arderne-venas-800.webp",
+    "ancho": 536,
+    "alto": 800
+   },
+   {
+    "archivo": "arderne-venas-1600.webp",
+    "ancho": 768,
+    "alto": 1146
+   }
+  ],
+  "titulo_original": "Figura anatómica: las venas"
+ },
+ "arderne-musculos": {
+  "titulo": "Figura anatómica: los músculos",
+  "autor": "Taller de John of Arderne",
+  "fecha": "h. 1425–35",
+  "obra": "Rollo de Suecia de John of Arderne",
+  "ficha": "https://pdimagearchive.org/images/b9b0e082-e287-4062-a2fc-176b2c95615e/",
+  "archivos": [
+   {
+    "archivo": "arderne-musculos-800.webp",
+    "ancho": 536,
+    "alto": 800
+   },
+   {
+    "archivo": "arderne-musculos-1600.webp",
+    "ancho": 768,
+    "alto": 1146
+   }
+  ],
+  "titulo_original": "Figura anatómica: los músculos"
+ },
+ "arderne-visceras": {
+  "titulo": "Figura anatómica: las vísceras",
+  "autor": "Taller de John of Arderne",
+  "fecha": "h. 1425–35",
+  "obra": "Rollo de Suecia de John of Arderne",
+  "ficha": "https://pdimagearchive.org/images/f03f23ab-c6eb-4045-bf3f-91a9829c436e/",
+  "archivos": [
+   {
+    "archivo": "arderne-visceras-800.webp",
+    "ancho": 536,
+    "alto": 800
+   },
+   {
+    "archivo": "arderne-visceras-1600.webp",
+    "ancho": 768,
+    "alto": 1146
+   }
+  ],
+  "titulo_original": "Figura anatómica: las vísceras"
+ },
+ "arderne-huesos": {
+  "titulo": "Figura anatómica: los huesos",
+  "autor": "Taller de John of Arderne",
+  "fecha": "h. 1425–35",
+  "obra": "Rollo de Suecia de John of Arderne",
+  "ficha": "https://pdimagearchive.org/images/e667bf5d-3174-40fe-89b5-13fac25d766e/",
+  "archivos": [
+   {
+    "archivo": "arderne-huesos-800.webp",
+    "ancho": 536,
+    "alto": 800
+   },
+   {
+    "archivo": "arderne-huesos-1600.webp",
+    "ancho": 768,
+    "alto": 1146
+   }
+  ],
+  "titulo_original": "Figura anatómica: los huesos"
+ },
+ "gautier-cuello": {
+  "titulo": "Músculos de la nuca",
+  "autor": "Jacques Fabien Gautier d'Agoty",
+  "fecha": "1745",
+  "obra": "Myologie complète en couleur et grandeur naturelle",
+  "ficha": "https://pdimagearchive.org/images/df4bb7b9-e6b5-4c48-b355-10a88c2e67b0/",
+  "archivos": [
+   {
+    "archivo": "gautier-cuello-800.webp",
+    "ancho": 629,
+    "alto": 800
+   },
+   {
+    "archivo": "gautier-cuello-1600.webp",
+    "ancho": 943,
+    "alto": 1200
+   }
+  ],
+  "titulo_original": "Muscles of the Neck"
+ },
+ "gautier-angel": {
+  "titulo": "Espalda desollada de una mujer, el «ángel anatómico»",
+  "autor": "Jacques Fabien Gautier d'Agoty",
+  "fecha": "1746",
+  "obra": "Suite de l’essai d’anatomie",
+  "ficha": "https://pdimagearchive.org/images/860950f0-79de-45d6-872e-b943553b1dbe/",
+  "archivos": [
+   {
+    "archivo": "gautier-angel-800.webp",
+    "ancho": 605,
+    "alto": 800
+   },
+   {
+    "archivo": "gautier-angel-1600.webp",
+    "ancho": 1000,
+    "alto": 1322
+   }
+  ],
+  "titulo_original": "Écorché of a Woman’s Back"
+ },
+ "gautier-brazo": {
+  "titulo": "Músculos de la mano y el brazo",
+  "autor": "Jacques Fabien Gautier d'Agoty",
+  "fecha": "1745",
+  "obra": "Myologie complète en couleur et grandeur naturelle",
+  "ficha": "https://pdimagearchive.org/images/e49f4e11-8ab7-47c5-a3cf-aa45bf253061/",
+  "archivos": [
+   {
+    "archivo": "gautier-brazo-800.webp",
+    "ancho": 617,
+    "alto": 800
+   },
+   {
+    "archivo": "gautier-brazo-1600.webp",
+    "ancho": 925,
+    "alto": 1200
+   }
+  ],
+  "titulo_original": "Muscles of the Hand and Arm"
+ },
+ "gautier-mano": {
+  "titulo": "Músculos de la mano",
+  "autor": "Jacques Fabien Gautier d'Agoty",
+  "fecha": "1745",
+  "obra": "Myologie complète en couleur et grandeur naturelle",
+  "ficha": "https://pdimagearchive.org/images/c16d758a-cd59-4149-b01a-a6cdb520c12a/",
+  "archivos": [
+   {
+    "archivo": "gautier-mano-800.webp",
+    "ancho": 591,
+    "alto": 800
+   },
+   {
+    "archivo": "gautier-mano-1600.webp",
+    "ancho": 887,
+    "alto": 1200
+   }
+  ],
+  "titulo_original": "Muscles of the Hand"
+ },
+ "gautier-pierna": {
+  "titulo": "Músculos del pie y la pierna",
+  "autor": "Jacques Fabien Gautier d'Agoty",
+  "fecha": "1745",
+  "obra": "Myologie complète en couleur et grandeur naturelle",
+  "ficha": "https://pdimagearchive.org/images/d517b320-f87a-4f9d-af23-6ac2e0623d34/",
+  "archivos": [
+   {
+    "archivo": "gautier-pierna-800.webp",
+    "ancho": 562,
+    "alto": 800
+   },
+   {
+    "archivo": "gautier-pierna-1600.webp",
+    "ancho": 843,
+    "alto": 1200
+   }
+  ],
+  "titulo_original": "Muscles of the Foot and Leg"
+ },
+ "juste-1": {
+  "titulo": "Pirámide de hombres I",
+  "autor": "Juste de Juste",
+  "fecha": "h. 1540",
+  "obra": "",
+  "ficha": "https://pdimagearchive.org/images/29f64825-ae18-48d1-84ce-9325e3b491ec/",
+  "archivos": [
+   {
+    "archivo": "juste-1-800.webp",
+    "ancho": 598,
+    "alto": 800
+   },
+   {
+    "archivo": "juste-1-1600.webp",
+    "ancho": 897,
+    "alto": 1200
+   }
+  ],
+  "titulo_original": "Pyramid of Men"
+ },
+ "juste-2": {
+  "titulo": "Pirámide de hombres II",
+  "autor": "Juste de Juste",
+  "fecha": "h. 1540",
+  "obra": "",
+  "ficha": "https://pdimagearchive.org/images/49a84174-efec-48ab-bed3-b34fcb3b87b7/",
+  "archivos": [
+   {
+    "archivo": "juste-2-800.webp",
+    "ancho": 645,
+    "alto": 800
+   },
+   {
+    "archivo": "juste-2-1600.webp",
+    "ancho": 967,
+    "alto": 1200
+   }
+  ],
+  "titulo_original": "Pyramid of Men"
+ },
+ "juste-3": {
+  "titulo": "Pirámide de hombres III",
+  "autor": "Juste de Juste",
+  "fecha": "h. 1540",
+  "obra": "",
+  "ficha": "https://pdimagearchive.org/images/e151ab49-5f40-4660-8521-d894c05d8e6a/",
+  "archivos": [
+   {
+    "archivo": "juste-3-800.webp",
+    "ancho": 593,
+    "alto": 800
+   },
+   {
+    "archivo": "juste-3-1600.webp",
+    "ancho": 889,
+    "alto": 1200
+   }
+  ],
+  "titulo_original": "Pyramid of Men"
+ },
+ "juste-4": {
+  "titulo": "Pirámide de hombres IV",
+  "autor": "Juste de Juste",
+  "fecha": "h. 1540",
+  "obra": "",
+  "ficha": "https://pdimagearchive.org/images/f1249609-f298-4a85-88b0-0f02957299a3/",
+  "archivos": [
+   {
+    "archivo": "juste-4-800.webp",
+    "ancho": 603,
+    "alto": 800
+   },
+   {
+    "archivo": "juste-4-1600.webp",
+    "ancho": 905,
+    "alto": 1200
+   }
+  ],
+  "titulo_original": "Pyramid of Men"
+ },
+ "juste-giro": {
+  "titulo": "Hombre que vuelve la cabeza",
+  "autor": "Juste de Juste",
+  "fecha": "h. 1540",
+  "obra": "",
+  "ficha": "https://pdimagearchive.org/images/d239139a-0ab8-481f-b636-51cbbf27c6e5/",
+  "archivos": [
+   {
+    "archivo": "juste-giro-800.webp",
+    "ancho": 358,
+    "alto": 800
+   },
+   {
+    "archivo": "juste-giro-1600.webp",
+    "ancho": 537,
+    "alto": 1200
+   }
+  ],
+  "titulo_original": "Man Turning His Head to the Left"
+ },
+ "galle-ecorche": {
+  "titulo": "Desollado con el brazo izquierdo desprendido",
+  "autor": "Philips Galle",
+  "fecha": "1580",
+  "obra": "",
+  "ficha": "https://pdimagearchive.org/images/c0b38044-68d8-481b-8377-fe7a715ae684/",
+  "archivos": [
+   {
+    "archivo": "galle-ecorche-800.webp",
+    "ancho": 567,
+    "alto": 800
+   },
+   {
+    "archivo": "galle-ecorche-1600.webp",
+    "ancho": 851,
+    "alto": 1200
+   }
+  ],
+  "titulo_original": "Ecorché, Left Arm Detatched"
+ },
+ "vesalio": {
+  "titulo": "Segunda lámina de los músculos",
+  "autor": "Taller de Tiziano",
+  "fecha": "1543",
+  "obra": "De humani corporis fabrica, de Andrés Vesalio",
+  "ficha": "https://pdimagearchive.org/images/43a91d05-b532-48ae-840e-a8d1a17f036c/",
+  "archivos": [
+   {
+    "archivo": "vesalio-800.webp",
+    "ancho": 477,
+    "alto": 800
+   },
+   {
+    "archivo": "vesalio-1600.webp",
+    "ancho": 540,
+    "alto": 906
+   }
+  ],
+  "titulo_original": "Illustration from the “studio of Titian” featured in <em>De Humani Corporis Fabrica</em>."
+ },
+ "mascagni": {
+  "titulo": "Vísceras humanas",
+  "autor": "Paolo Mascagni",
+  "fecha": "1823–31",
+  "obra": "Anatomia universa",
+  "ficha": "https://pdimagearchive.org/images/5b05d3fe-01ff-4766-ac20-391ba4cb3c67/",
+  "archivos": [
+   {
+    "archivo": "mascagni-800.webp",
+    "ancho": 640,
+    "alto": 800
+   },
+   {
+    "archivo": "mascagni-1600.webp",
+    "ancho": 819,
+    "alto": 1024
+   }
+  ],
+  "titulo_original": "Human Viscera"
+ },
+ "perry-a": {
+  "titulo": "Lámina sobre el aborto",
+  "autor": "Joseph Perry",
+  "fecha": "1834",
+  "obra": "Graphic Illustrations of Abortion and the Diseases of Menstruation",
+  "ficha": "https://pdimagearchive.org/images/50cbcdcb-8c98-4934-a582-8f8590b9d397/",
+  "archivos": [
+   {
+    "archivo": "perry-a-800.webp",
+    "ancho": 779,
+    "alto": 800
+   },
+   {
+    "archivo": "perry-a-1600.webp",
+    "ancho": 1124,
+    "alto": 1154
+   }
+  ],
+  "titulo_original": "Lámina sobre el aborto"
+ },
+ "perry-b": {
+  "titulo": "Lámina sobre el aborto",
+  "autor": "Joseph Perry",
+  "fecha": "1834",
+  "obra": "Graphic Illustrations of Abortion and the Diseases of Menstruation",
+  "ficha": "https://pdimagearchive.org/images/5fecb1ed-e83a-4a1e-97fe-ea5dcd175056/",
+  "archivos": [
+   {
+    "archivo": "perry-b-800.webp",
+    "ancho": 670,
+    "alto": 800
+   },
+   {
+    "archivo": "perry-b-1600.webp",
+    "ancho": 1340,
+    "alto": 1600
+   }
+  ],
+  "titulo_original": "Lámina sobre el aborto"
+ },
+ "perry-c": {
+  "titulo": "Lámina sobre el aborto",
+  "autor": "Joseph Perry",
+  "fecha": "1834",
+  "obra": "Graphic Illustrations of Abortion and the Diseases of Menstruation",
+  "ficha": "https://pdimagearchive.org/images/5e61fc96-d42f-4f72-96d3-1fc5fa8f6404/",
+  "archivos": [
+   {
+    "archivo": "perry-c-800.webp",
+    "ancho": 587,
+    "alto": 800
+   },
+   {
+    "archivo": "perry-c-1600.webp",
+    "ancho": 1165,
+    "alto": 1587
+   }
+  ],
+  "titulo_original": "Lámina sobre el aborto"
+ },
+ "perry-d": {
+  "titulo": "Lámina sobre el aborto",
+  "autor": "Joseph Perry",
+  "fecha": "1834",
+  "obra": "Graphic Illustrations of Abortion and the Diseases of Menstruation",
+  "ficha": "https://pdimagearchive.org/images/36ca1dc4-e33c-41dc-b827-972453494d1c/",
+  "archivos": [
+   {
+    "archivo": "perry-d-800.webp",
+    "ancho": 593,
+    "alto": 800
+   },
+   {
+    "archivo": "perry-d-1600.webp",
+    "ancho": 1186,
+    "alto": 1600
+   }
+  ],
+  "titulo_original": "Lámina sobre el aborto"
+ },
+ "perry-e": {
+  "titulo": "Lámina sobre el aborto",
+  "autor": "Joseph Perry",
+  "fecha": "1834",
+  "obra": "Graphic Illustrations of Abortion and the Diseases of Menstruation",
+  "ficha": "https://pdimagearchive.org/images/e5378cbf-3654-4318-93b6-3efd037132e0/",
+  "archivos": [
+   {
+    "archivo": "perry-e-800.webp",
+    "ancho": 608,
+    "alto": 800
+   },
+   {
+    "archivo": "perry-e-1600.webp",
+    "ancho": 1216,
+    "alto": 1600
+   }
+  ],
+  "titulo_original": "Lámina sobre el aborto"
+ },
+ "serpiente": {
+  "titulo": "La serpiente del ventrículo izquierdo de John Pennant",
+  "autor": "Edward May",
+  "fecha": "1639",
+  "obra": "A Most Certaine and True Relation of a Strange Monster or Serpent",
+  "ficha": "https://pdimagearchive.org/images/f25c8e83-6258-42f2-9e4e-54421780f6cf/",
+  "archivos": [
+   {
+    "archivo": "serpiente-800.webp",
+    "ancho": 645,
+    "alto": 800
+   },
+   {
+    "archivo": "serpiente-1600.webp",
+    "ancho": 1041,
+    "alto": 1292
+   }
+  ],
+  "titulo_original": "The Cardiac Serpent Curled in John Pennant’s Left Ventricle"
+ },
+ "parteras": {
+  "titulo": "Figuras del parto",
+  "autor": "Anónimo",
+  "fecha": "1637",
+  "obra": "The Expert Midwife",
+  "ficha": "https://pdimagearchive.org/images/bc500566-9a36-4470-802c-51fcf7dffb98/",
+  "archivos": [
+   {
+    "archivo": "parteras-800.webp",
+    "ancho": 800,
+    "alto": 567
+   },
+   {
+    "archivo": "parteras-1600.webp",
+    "ancho": 1600,
+    "alto": 1135
+   }
+  ],
+  "titulo_original": "Birth Figures"
+ },
+ "herido-ms290": {
+  "titulo": "Hombre herido",
+  "autor": "Anónimo",
+  "fecha": "mediados del siglo XV",
+  "obra": "Wellcome MS 290",
+  "ficha": "https://pdimagearchive.org/images/bd41e9c4-1271-4a1b-93eb-edb3c5fbd500/",
+  "archivos": [
+   {
+    "archivo": "herido-ms290-800.webp",
+    "ancho": 571,
+    "alto": 800
+   },
+   {
+    "archivo": "herido-ms290-1600.webp",
+    "ancho": 731,
+    "alto": 1024
+   }
+  ],
+  "titulo_original": "Wound Man"
+ },
+ "herido-feldbuch": {
+  "titulo": "Hombre herido",
+  "autor": "Hans von Gersdorff",
+  "fecha": "1530",
+  "obra": "Feldbuch der Wundarznei",
+  "ficha": "https://pdimagearchive.org/images/741e43e0-6d1c-403c-a643-3eb98bf1fe29/",
+  "archivos": [
+   {
+    "archivo": "herido-feldbuch-800.webp",
+    "ancho": 541,
+    "alto": 800
+   },
+   {
+    "archivo": "herido-feldbuch-1600.webp",
+    "ancho": 800,
+    "alto": 1184
+   }
+  ],
+  "titulo_original": "Wound Man"
+ },
+ "herido-white": {
+  "titulo": "Hombre herido",
+  "autor": "Robert White",
+  "fecha": "1678",
+  "obra": "A Compleat Discourse of Wounds",
+  "ficha": "https://pdimagearchive.org/images/ebc9c570-a537-4d8c-acd8-f8b18b2aaa27/",
+  "archivos": [
+   {
+    "archivo": "herido-white-800.webp",
+    "ancho": 559,
+    "alto": 800
+   },
+   {
+    "archivo": "herido-white-1600.webp",
+    "ancho": 800,
+    "alto": 1144
+   }
+  ],
+  "titulo_original": "Wound Man"
+ },
+ "arderne-sangre": {
+  "titulo": "Paciente que sangra",
+  "autor": "Taller de John of Arderne",
+  "fecha": "h. 1425–35",
+  "obra": "Rollo de Suecia de John of Arderne",
+  "ficha": "https://pdimagearchive.org/images/7edcfb8a-4d82-457c-9a2d-c122ddb9458d/",
+  "archivos": [
+   {
+    "archivo": "arderne-sangre-800.webp",
+    "ancho": 612,
+    "alto": 800
+   },
+   {
+    "archivo": "arderne-sangre-1600.webp",
+    "ancho": 1173,
+    "alto": 1533
+   }
+  ],
+  "titulo_original": "Paciente que sangra"
+ },
+ "bartisch-1": {
+  "titulo": "Cirugía del ojo",
+  "autor": "Georg Bartisch",
+  "fecha": "1583",
+  "obra": "Ophthalmodouleia, das ist Augendienst",
+  "ficha": "https://pdimagearchive.org/images/476fe4cc-34c3-407a-9dba-7c2e67db4fed/",
+  "archivos": [
+   {
+    "archivo": "bartisch-1-800.webp",
+    "ancho": 474,
+    "alto": 800
+   },
+   {
+    "archivo": "bartisch-1-1600.webp",
+    "ancho": 540,
+    "alto": 911
+   }
+  ],
+  "titulo_original": "Cirugía del ojo"
+ },
+ "bartisch-2": {
+  "titulo": "Cirugía del ojo",
+  "autor": "Georg Bartisch",
+  "fecha": "1583",
+  "obra": "Ophthalmodouleia, das ist Augendienst",
+  "ficha": "https://pdimagearchive.org/images/6897bb27-e875-4922-964c-95b1f3d44926/",
+  "archivos": [
+   {
+    "archivo": "bartisch-2-800.webp",
+    "ancho": 463,
+    "alto": 800
+   },
+   {
+    "archivo": "bartisch-2-1600.webp",
+    "ancho": 540,
+    "alto": 933
+   }
+  ],
+  "titulo_original": "Cirugía del ojo"
+ },
+ "bartisch-3": {
+  "titulo": "Cirugía del ojo",
+  "autor": "Georg Bartisch",
+  "fecha": "1583",
+  "obra": "Ophthalmodouleia, das ist Augendienst",
+  "ficha": "https://pdimagearchive.org/images/a6758ee4-5a53-48f7-9c3e-2113623f3ec1/",
+  "archivos": [
+   {
+    "archivo": "bartisch-3-800.webp",
+    "ancho": 437,
+    "alto": 800
+   },
+   {
+    "archivo": "bartisch-3-1600.webp",
+    "ancho": 540,
+    "alto": 989
+   }
+  ],
+  "titulo_original": "Cirugía del ojo"
+ },
+ "lenguas": {
+  "titulo": "Fases de la lengua en la fiebre amarilla",
+  "autor": "Charles Philibert de Lasteyrie",
+  "fecha": "1820",
+  "obra": "Observations sur la fièvre jaune, faites à Cadix",
+  "ficha": "https://pdimagearchive.org/images/5a68f315-4202-40e8-b59f-db5c1fe8caf6/",
+  "archivos": [
+   {
+    "archivo": "lenguas-800.webp",
+    "ancho": 652,
+    "alto": 800
+   },
+   {
+    "archivo": "lenguas-1600.webp",
+    "ancho": 834,
+    "alto": 1024
+   }
+  ],
+  "titulo_original": "Different Stages of a Diseased Tongue with Yellow Fever"
+ },
+ "mano-viruela": {
+  "titulo": "La mano de Sarah Nelmes, infectada de viruela vacuna",
+  "autor": "Edward Jenner (estudio de)",
+  "fecha": "1796",
+  "obra": "An Inquiry into the Causes and Effects of the Variolae Vaccinae",
+  "ficha": "https://pdimagearchive.org/images/b94cdd3b-9ab1-4700-98e1-51345baf3324/",
+  "archivos": [
+   {
+    "archivo": "mano-viruela-800.webp",
+    "ancho": 800,
+    "alto": 489
+   },
+   {
+    "archivo": "mano-viruela-1600.webp",
+    "ancho": 1400,
+    "alto": 856
+   }
+  ],
+  "titulo_original": "The Hand of Sarah Nelmes Infected by Cowpox"
+ },
+ "gomas": {
+  "titulo": "Tumores gomosos",
+  "autor": "Anónimo",
+  "fecha": "1896",
+  "obra": "Plain Home Talk",
+  "ficha": "https://pdimagearchive.org/images/f068850a-aba4-4c1d-9e7c-c4f9156c0c88/",
+  "archivos": [
+   {
+    "archivo": "gomas-800.webp",
+    "ancho": 662,
+    "alto": 800
+   },
+   {
+    "archivo": "gomas-1600.webp",
+    "ancho": 1325,
+    "alto": 1600
+   }
+  ],
+  "titulo_original": "Gummy Tumors"
+ },
+ "arderne-tabla": {
+  "titulo": "Paciente atado a la tabla",
+  "autor": "Taller de John of Arderne",
+  "fecha": "h. 1425–35",
+  "obra": "Rollo de Suecia de John of Arderne",
+  "ficha": "https://pdimagearchive.org/images/97bfd6bb-fd44-4705-bbaa-c34724f146de/",
+  "archivos": [
+   {
+    "archivo": "arderne-tabla-800.webp",
+    "ancho": 596,
+    "alto": 800
+   },
+   {
+    "archivo": "arderne-tabla-1600.webp",
+    "ancho": 1192,
+    "alto": 1600
+   }
+  ],
+  "titulo_original": "Paciente atado a la tabla"
+ },
+ "arderne-fistula": {
+  "titulo": "Paciente con una herida en el vientre",
+  "autor": "Taller de John of Arderne",
+  "fecha": "h. 1425–35",
+  "obra": "Rollo de Suecia de John of Arderne",
+  "ficha": "https://pdimagearchive.org/images/b6287931-96ed-410f-b01a-1686613211df/",
+  "archivos": [
+   {
+    "archivo": "arderne-fistula-800.webp",
+    "ancho": 588,
+    "alto": 800
+   },
+   {
+    "archivo": "arderne-fistula-1600.webp",
+    "ancho": 1161,
+    "alto": 1580
+   }
+  ],
+  "titulo_original": "Paciente con fístula"
+ },
+ "wren": {
+  "titulo": "La cara inferior del cerebro",
+  "autor": "Christopher Wren",
+  "fecha": "1664",
+  "obra": "Cerebri anatome, de Thomas Willis",
+  "ficha": "https://pdimagearchive.org/images/1d09367a-865f-43ee-8483-51e5cdb6dc5a/",
+  "archivos": [
+   {
+    "archivo": "wren-800.webp",
+    "ancho": 637,
+    "alto": 800
+   },
+   {
+    "archivo": "wren-1600.webp",
+    "ancho": 1274,
+    "alto": 1600
+   }
+  ],
+  "titulo_original": "The Lower Side of the Brain"
+ },
+ "balbi": {
+  "titulo": "Cabeza anatómica hecha de cuerpos",
+  "autor": "Filippo Balbi",
+  "fecha": "1854",
+  "obra": "",
+  "ficha": "https://pdimagearchive.org/images/54f31bb0-353f-491b-a379-646b2ffee9a5/",
+  "archivos": [
+   {
+    "archivo": "balbi-800.webp",
+    "ancho": 631,
+    "alto": 800
+   },
+   {
+    "archivo": "balbi-1600.webp",
+    "ancho": 946,
+    "alto": 1200
+   }
+  ],
+  "titulo_original": "Cabeza anatómica hecha de cuerpos"
+ },
+ "radiaciones": {
+  "titulo": "Radiaciones interiores del cerebro",
+  "autor": "Edwin D. Babbitt",
+  "fecha": "1878",
+  "obra": "The Principles of Light and Color",
+  "ficha": "https://pdimagearchive.org/images/38e3363d-9713-440d-8017-0e11bf42d9c3/",
+  "archivos": [
+   {
+    "archivo": "radiaciones-800.webp",
+    "ancho": 620,
+    "alto": 800
+   },
+   {
+    "archivo": "radiaciones-1600.webp",
+    "ancho": 1205,
+    "alto": 1554
+   }
+  ],
+  "titulo_original": "Interior Radiations of the Brain"
+ },
+ "cabezas": {
+  "titulo": "Dos cabezas con el cerebro al aire",
+  "autor": "Jacques Fabien Gautier d'Agoty",
+  "fecha": "1748",
+  "obra": "Anatomie de la tête",
+  "ficha": "https://pdimagearchive.org/images/6d178c1d-e819-4a50-ba7f-e8aba69a9fb0/",
+  "archivos": [
+   {
+    "archivo": "cabezas-800.webp",
+    "ancho": 679,
+    "alto": 550
+   }
+  ],
+  "titulo_original": "Two heads with brains exposed"
+ },
+ "frankenstein": {
+  "titulo": "Frankenstein",
+  "autor": "Theodor von Holst",
+  "fecha": "1831",
+  "obra": "Frankenstein; or, The Modern Prometheus",
+  "ficha": "https://pdimagearchive.org/images/c5ada3da-7250-4580-a8d7-b22c029de210/",
+  "archivos": [
+   {
+    "archivo": "frankenstein-800.webp",
+    "ancho": 613,
+    "alto": 800
+   },
+   {
+    "archivo": "frankenstein-1600.webp",
+    "ancho": 785,
+    "alto": 1024
+   }
+  ],
+  "titulo_original": "Frankenstein"
+ },
+ "catacumbas": {
+  "titulo": "Catacumbas de París",
+  "autor": "Nadar",
+  "fecha": "1861",
+  "obra": "",
+  "ficha": "https://pdimagearchive.org/images/62e0b4fa-067e-4f8b-99b6-27f6bdbed9a7/",
+  "archivos": [
+   {
+    "archivo": "catacumbas-800.webp",
+    "ancho": 641,
+    "alto": 800
+   },
+   {
+    "archivo": "catacumbas-1600.webp",
+    "ancho": 1281,
+    "alto": 1600
+   }
+  ],
+  "titulo_original": "Paris Catacombs"
+ },
+ "virgilio": {
+  "titulo": "Cita de Virgilio en las catacumbas de París",
+  "autor": "Nadar",
+  "fecha": "1861",
+  "obra": "",
+  "ficha": "https://pdimagearchive.org/images/d641b6f5-81fc-4ded-baae-9df6f0437e90/",
+  "archivos": [
+   {
+    "archivo": "virgilio-800.webp",
+    "ancho": 661,
+    "alto": 800
+   },
+   {
+    "archivo": "virgilio-1600.webp",
+    "ancho": 846,
+    "alto": 1024
+   }
+  ],
+  "titulo_original": "Quote from Virgil in the Paris Catacombs"
+ },
+ "media-calavera": {
+  "titulo": "Busto: mitad esqueleto, mitad mujer",
+  "autor": "Anónimo",
+  "fecha": "h. 1615–1664",
+  "obra": "",
+  "ficha": "https://pdimagearchive.org/images/dadc9f0d-c2fd-440a-a0de-2107e55a7037/",
+  "archivos": [
+   {
+    "archivo": "media-calavera-800.webp",
+    "ancho": 596,
+    "alto": 800
+   },
+   {
+    "archivo": "media-calavera-1600.webp",
+    "ancho": 894,
+    "alto": 1200
+   }
+  ],
+  "titulo_original": "Bust of Half Skeleton and Half Woman"
+ },
+ "van-dyk": {
+  "titulo": "Esqueleto humano",
+  "autor": "Cornelis van Dyk",
+  "fecha": "1680",
+  "obra": "Osteologia",
+  "ficha": "https://pdimagearchive.org/images/753d9481-2daa-4d55-b57b-608c73eb6b51/",
+  "archivos": [
+   {
+    "archivo": "van-dyk-800.webp",
+    "ancho": 505,
+    "alto": 800
+   },
+   {
+    "archivo": "van-dyk-1600.webp",
+    "ancho": 631,
+    "alto": 1000
+   }
+  ],
+  "titulo_original": "Skeleton of a Human Being (Heroic)"
+ },
+ "sujeto": {
+  "titulo": "El sujeto y su esqueleto",
+  "autor": "Anónimo",
+  "fecha": "1897",
+  "obra": "Magic: Stage Illusions and Scientific Diversions",
+  "ficha": "https://pdimagearchive.org/images/d24ec705-f57a-4545-bba5-861f5f994123/",
+  "archivos": [
+   {
+    "archivo": "sujeto-800.webp",
+    "ancho": 800,
+    "alto": 745
+   },
+   {
+    "archivo": "sujeto-1600.webp",
+    "ancho": 1600,
+    "alto": 1491
+   }
+  ],
+  "titulo_original": "The Subject and His Skeleton"
+ },
+ "shunsho": {
+  "titulo": "El espíritu del monje renegado",
+  "autor": "Katsukawa Shunshō",
+  "fecha": "1783",
+  "obra": "",
+  "ficha": "https://pdimagearchive.org/images/00c8ccff-2859-4b1c-bd61-4c2ad163e6d7/",
+  "archivos": [
+   {
+    "archivo": "shunsho-800.webp",
+    "ancho": 740,
+    "alto": 800
+   },
+   {
+    "archivo": "shunsho-1600.webp",
+    "ancho": 832,
+    "alto": 900
+   }
+  ],
+  "titulo_original": "Spirit of the Renegade Monk"
+ },
+ "mascara-schiller": {
+  "titulo": "Máscara mortuoria de Friedrich Schiller",
+  "autor": "Martin Gottlieb Klauer",
+  "fecha": "1805",
+  "obra": "Colección Laurence Hutton",
+  "ficha": "https://pdimagearchive.org/images/3b174e2e-9cbe-473e-9181-c0458fb82ca0/",
+  "archivos": [
+   {
+    "archivo": "mascara-schiller-800.webp",
+    "ancho": 580,
+    "alto": 800
+   },
+   {
+    "archivo": "mascara-schiller-1600.webp",
+    "ancho": 742,
+    "alto": 1024
+   }
+  ],
+  "titulo_original": "Death Mask of Friedrich Schiller"
+ },
+ "mascara-newton": {
+  "titulo": "Máscara mortuoria de Isaac Newton",
+  "autor": "Louis-François Roubiliac",
+  "fecha": "1727",
+  "obra": "Colección Laurence Hutton",
+  "ficha": "https://pdimagearchive.org/images/3e31de54-331f-4a52-8e48-85db3fe30b91/",
+  "archivos": [
+   {
+    "archivo": "mascara-newton-800.webp",
+    "ancho": 676,
+    "alto": 800
+   },
+   {
+    "archivo": "mascara-newton-1600.webp",
+    "ancho": 865,
+    "alto": 1024
+   }
+  ],
+  "titulo_original": "Death Mask of Isaac Newton"
+ },
+ "harvey": {
+  "titulo": "William Harvey disecciona el cuerpo de Thomas Parr",
+  "autor": "Anónimo",
+  "fecha": "h. 1900",
+  "obra": "",
+  "ficha": "https://pdimagearchive.org/images/2bcb745e-ca02-46f8-8709-3d33a4c32d90/",
+  "archivos": [
+   {
+    "archivo": "harvey-800.webp",
+    "ancho": 800,
+    "alto": 613
+   },
+   {
+    "archivo": "harvey-1600.webp",
+    "ancho": 1500,
+    "alto": 1149
+   }
+  ],
+  "titulo_original": "William Harvey dissecting the body of Thomas Parr"
+ },
+ "aldini": {
+  "titulo": "Experimentos de galvanismo sobre cadáveres, lámina IV",
+  "autor": "Giovanni Aldini",
+  "fecha": "1804",
+  "obra": "Essai théorique et expérimental sur le galvanisme",
+  "ficha": "https://pdimagearchive.org/images/6b9403ce-e9ec-4303-a3ab-eba6dba57af9/",
+  "archivos": [
+   {
+    "archivo": "aldini-800.webp",
+    "ancho": 800,
+    "alto": 586
+   },
+   {
+    "archivo": "aldini-1600.webp",
+    "ancho": 1280,
+    "alto": 937
+   }
+  ],
+  "titulo_original": "Plate 4 from Aldini’s <em>Essai théorique et expérimental sur le galvanisme, avec une série d’expériences</em> (1804)"
+ },
+ "rowlandson": {
+  "titulo": "Ladrones de cadáveres, con la Muerte de sereno",
+  "autor": "Thomas Rowlandson",
+  "fecha": "finales del siglo XVIII",
+  "obra": "",
+  "ficha": "https://pdimagearchive.org/images/a80ff512-f1dc-4a85-8b33-5be5955e5105/",
+  "archivos": [
+   {
+    "archivo": "rowlandson-800.webp",
+    "ancho": 635,
+    "alto": 800
+   },
+   {
+    "archivo": "rowlandson-1600.webp",
+    "ancho": 1270,
+    "alto": 1600
+   }
+  ],
+  "titulo_original": "Grave-robbers, with death pictured as a nightwatchman"
+ },
+ "embalsamar-1": {
+  "titulo": "Comienzo de una disección",
+  "autor": "Anónimo",
+  "fecha": "1897",
+  "obra": "The Champion Text Book on Embalming",
+  "ficha": "https://pdimagearchive.org/images/206e99f2-1aaa-4bca-8eff-fa2313537ce3/",
+  "archivos": [
+   {
+    "archivo": "embalsamar-1-800.webp",
+    "ancho": 800,
+    "alto": 537
+   },
+   {
+    "archivo": "embalsamar-1-1600.webp",
+    "ancho": 1000,
+    "alto": 671
+   }
+  ],
+  "titulo_original": "Beginning a Dissection"
+ },
+ "embalsamar-2": {
+  "titulo": "Aspiración de la sangre del corazón",
+  "autor": "Anónimo",
+  "fecha": "1897",
+  "obra": "The Champion Text Book on Embalming",
+  "ficha": "https://pdimagearchive.org/images/40f2e956-a81e-4892-9c37-a7e239d32a68/",
+  "archivos": [
+   {
+    "archivo": "embalsamar-2-800.webp",
+    "ancho": 800,
+    "alto": 522
+   },
+   {
+    "archivo": "embalsamar-2-1600.webp",
+    "ancho": 1000,
+    "alto": 652
+   }
+  ],
+  "titulo_original": "Aspirating Blood from the Heart"
+ },
+ "embalsamar-3": {
+  "titulo": "Inyección arterial por el ojo",
+  "autor": "Anónimo",
+  "fecha": "1897",
+  "obra": "The Champion Text Book on Embalming",
+  "ficha": "https://pdimagearchive.org/images/e6321321-8cb1-4aef-872d-d80645ea06d4/",
+  "archivos": [
+   {
+    "archivo": "embalsamar-3-800.webp",
+    "ancho": 800,
+    "alto": 522
+   },
+   {
+    "archivo": "embalsamar-3-1600.webp",
+    "ancho": 1000,
+    "alto": 652
+   }
+  ],
+  "titulo_original": "Arterial Injection by the Eye Process"
+ },
+ "molde": {
+  "titulo": "Vaciado de un cuerpo a medio diseccionar",
+  "autor": "John Goodsir, D. M. Greig",
+  "fecha": "h. 1845",
+  "obra": "The Sack-’Em-Up Men",
+  "ficha": "https://pdimagearchive.org/images/0fa04b4e-b1a9-48ef-a044-b5d832e86deb/",
+  "archivos": [
+   {
+    "archivo": "molde-800.webp",
+    "ancho": 800,
+    "alto": 558
+   },
+   {
+    "archivo": "molde-1600.webp",
+    "ancho": 1470,
+    "alto": 1026
+   }
+  ],
+  "titulo_original": "Cast of a partially dissected body"
+ },
+ "soutine": {
+  "titulo": "Res abierta en canal",
+  "autor": "Chaïm Soutine",
+  "fecha": "1926",
+  "obra": "",
+  "ficha": "https://pdimagearchive.org/images/d6769c09-89da-4174-9775-e77056650b76/",
+  "archivos": [
+   {
+    "archivo": "soutine-800.webp",
+    "ancho": 565,
+    "alto": 800
+   },
+   {
+    "archivo": "soutine-1600.webp",
+    "ancho": 1130,
+    "alto": 1600
+   }
+  ],
+  "titulo_original": "Carcass of Beef"
+ }
+}
