@@ -2,7 +2,9 @@
 // Cada escena con data-scrub recibe su progreso en --p (0 a 1):
 //   pegado → de que la escena toca el borde superior a que se suelta (escenas sticky)
 //   paso   → de que asoma por abajo a que sale por arriba (escenas que pasan)
-// Las láminas con data-enfoque reciben --d: 0 en el centro de la pantalla, 1 lejos de él.
+// Las láminas con data-enfoque reciben --d: 0 a la altura del centro de la pantalla, 1 lejos de él.
+// Sólo cuenta la altura (en una fila, las de los lados se aclaran a la vez que la del medio), salvo en
+// la pista horizontal de «La carne», donde cuenta la distancia en horizontal.
 
 const raiz = document.documentElement;
 const mueve = raiz.classList.contains('scrub');
@@ -13,6 +15,7 @@ const $$ = (sel, el = document) => [...el.querySelectorAll(sel)];
 const escenas = $$('[data-scrub]').map(el => ({ el, tipo: el.dataset.scrub, fx: el.dataset.fx || el.id, top: 0, alto: 0, p: -1 }));
 const actos = $$('section[data-acto]');
 const enfoques = $$('[data-enfoque]');
+const enPista = new Set(enfoques.filter(el => el.closest('[data-pista]')));
 const hud = {
     num: $('[data-acto-num]'), nombre: $('[data-acto-nombre]'), cm: $('[data-cm]'),
     pulso: $('[data-pulso]'), temp: $('[data-temp]'), pm: $('[data-pm]'),
@@ -193,9 +196,8 @@ function cuadro() {
     const distancias = mueve ? enfoques.map(el => {
         const r = el.getBoundingClientRect();
         if (r.bottom < -vh || r.top > vh * 2 || r.right < -vw || r.left > vw * 2) return null;
-        const dx = Math.abs(r.left + r.width / 2 - vw / 2) / (vw * 0.6);
-        const dy = Math.abs(r.top + r.height / 2 - vh / 2) / (vh * 0.62);
-        return limitar(Math.max(dx, dy));
+        if (enPista.has(el)) return limitar(Math.abs(r.left + r.width / 2 - vw / 2) / (vw * 0.6));
+        return limitar(Math.abs(r.top + r.height / 2 - vh / 2) / (vh * 0.62));
     }) : [];
 
     constantes(y, total);
