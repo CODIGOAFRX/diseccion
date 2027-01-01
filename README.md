@@ -57,3 +57,5 @@ Sin dependencias ni frameworks: HTML, CSS y un módulo de JavaScript (`app/disec
 Worker de Cloudflare con archivos estáticos (`wrangler.jsonc`), enganchado a la ruta
 `pedrogomez.dev/proyecto/diseccion` y también publicado en `workers.dev`.
 GitHub Actions (`.github/workflows/ci.yml`) comprueba y construye en cada push y pull request.
+
+© 2027 Pedro Gómez
